@@ -22,6 +22,7 @@
 | **[discord-bookkeeping-bot](https://github.com/jan-grosche-debug/discord-bookkeeping-bot)** | Python | Complete bookkeeping for a small business via Discord slash commands: journal, inventory, PDF invoices, tax exports. In daily use |
 | **[discord-bounty-bot](https://github.com/jan-grosche-debug/discord-bounty-bot)** | Node.js | Client project: deal management, private tickets, automatic margin calculation and atomic quantity reservation. Zero dependencies (own WebSocket, Gateway and REST layer), 19 tests |
 | **[checkout-engine-showcase](https://github.com/jan-grosche-debug/checkout-engine-showcase)** | Node.js · Playwright · SQLite | Order automation engine with a state machine, per-phase latency measurement and a local test shop. 49 tests incl. browser end-to-end, CI via GitHub Actions |
+| **[discord-ki-assistent](https://github.com/jan-grosche-debug/discord-ki-assistent)** | Python · LLM API | Discord AI assistant for any OpenAI-compatible API: project knowledge, role-based access, cost limits. 30 tests, runs as a systemd service |
 | **[retail-stock-monitors](https://github.com/jan-grosche-debug/retail-stock-monitors)** | Node.js | Store and online availability monitors with smart scheduling and change-only Discord alerts |
 | **[llm-second-brain](https://github.com/jan-grosche-debug/llm-second-brain)** | Markdown · Claude Code | Template for an AI-maintained knowledge wiki: separate areas, change log, sources, conflicts flagged instead of overwritten |
 
