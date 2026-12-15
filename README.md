@@ -13,7 +13,7 @@
 - **Agentic coding**: custom skills, hooks, agent workflows and scheduled jobs around Claude Code and Codex, plus an AI-maintained knowledge wiki
 
 ### 🤝 Community
-- **[Münster AI](https://www.linkedin.com/company/muenster-ai/)** – member of the *Tech Space* team of Münster's student AI initiative
+- **Münster AI** – member of the *Tech Space* team of Münster's student AI initiative
 - **Neural Nodes** – member
 
 ### 📌 Featured projects
